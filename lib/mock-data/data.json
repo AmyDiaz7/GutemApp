@@ -1,0 +1,1618 @@
+{
+  "pedidos": [
+    {
+      "id": "edfa1040-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-09-01T11:11:11+00:00",
+      "estado": "transportando",
+      "cliente": 1077555444,
+      "metodoEntrega": "domicilio"
+    },
+    {
+      "id": "edfa1041-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-09-01T14:14:14+00:00",
+      "estado": "bodega",
+      "cliente": 901234567,
+      "metodoEntrega": "domicilio"
+    },
+    {
+      "id": "edfa1042-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-09-02T09:09:09+00:00",
+      "estado": "entregado",
+      "cliente": 52345678,
+      "metodoEntrega": "recoger"
+    },
+    {
+      "id": "edfa1043-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-09-02T10:30:00+00:00",
+      "estado": "pagado",
+      "cliente": 1033888999,
+      "metodoEntrega": "domicilio"
+    },
+    {
+      "id": "edfa1044-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-09-02T15:00:00+00:00",
+      "estado": "bodega",
+      "cliente": 900876543,
+      "metodoEntrega": "domicilio"
+    },
+    {
+      "id": "edfa1045-c3f2-45e3-939e-4a6d0c8f1a01",
+      "fecha": "2025-09-09T03:48:22+00:00",
+      "estado": "bodega",
+      "cliente": 41777888,
+      "metodoEntrega": "domicilio"
+    },
+    {
+      "id": "edfa1046-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-09-03T11:20:00+00:00",
+      "estado": "pagado",
+      "cliente": 1018456789,
+      "metodoEntrega": "recoger"
+    },
+    {
+      "id": "edfa1047-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-09-03T16:00:00+00:00",
+      "estado": "bodega",
+      "cliente": 900333222,
+      "metodoEntrega": "domicilio"
+    },
+    {
+      "id": "edfa1048-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-09-04T09:30:00+00:00",
+      "estado": "pendiente",
+      "cliente": 41777888,
+      "metodoEntrega": "domicilio"
+    },
+    {
+      "id": "edfa1049-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-09-04T10:00:00+00:00",
+      "estado": "pagado",
+      "cliente": 800250350,
+      "metodoEntrega": "domicilio"
+    },
+    {
+      "id": "edfa1050-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-09-04T14:10:00+00:00",
+      "estado": "bodega",
+      "cliente": 1122334455,
+      "metodoEntrega": "recoger"
+    },
+    {
+      "id": "edfa1051-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-09-05T08:00:00+00:00",
+      "estado": "pagado",
+      "cliente": 900765432,
+      "metodoEntrega": "recoger"
+    },
+    {
+      "id": "edfa1052-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-09-05T11:55:00+00:00",
+      "estado": "pendiente",
+      "cliente": 1098765432,
+      "metodoEntrega": "recoger"
+    },
+    {
+      "id": "edfa1053-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-09-05T16:30:00+00:00",
+      "estado": "pagado",
+      "cliente": 830500600,
+      "metodoEntrega": "domicilio"
+    },
+    {
+      "id": "edfa1054-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-09-06T09:00:00+00:00",
+      "estado": "pendiente",
+      "cliente": 1022987654,
+      "metodoEntrega": "domicilio"
+    },
+    {
+      "id": "edfa1055-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-09-06T13:00:00+00:00",
+      "estado": "pagado",
+      "cliente": 901001002,
+      "metodoEntrega": "domicilio"
+    },
+    {
+      "id": "edfa1056-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-09-06T15:45:00+00:00",
+      "estado": "pendiente",
+      "cliente": 79123456,
+      "metodoEntrega": "recoger"
+    },
+    {
+      "id": "edfa1057-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-09-07T08:30:00+00:00",
+      "estado": "pagado",
+      "cliente": 800987654,
+      "metodoEntrega": "domicilio"
+    },
+    {
+      "id": "edfa1058-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-09-07T10:15:00+00:00",
+      "estado": "pendiente",
+      "cliente": 1030500400,
+      "metodoEntrega": "recoger"
+    },
+    {
+      "id": "edfa1059-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-09-07T14:50:00+00:00",
+      "estado": "pagado",
+      "cliente": 900456789,
+      "metodoEntrega": "recoger"
+    },
+    {
+      "id": "edfa1060-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-09-08T09:00:00+00:00",
+      "estado": "pendiente",
+      "cliente": 1010203040,
+      "metodoEntrega": "recoger"
+    },
+    {
+      "id": "edfa1002-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-06-04T14:30:00+00:00",
+      "estado": "entregado",
+      "cliente": 79888777,
+      "metodoEntrega": "recoger"
+    },
+    {
+      "id": "edfa1003-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-06-05T11:15:00+00:00",
+      "estado": "entregado",
+      "cliente": 830005678,
+      "metodoEntrega": "recoger"
+    },
+    {
+      "id": "edfa1004-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-06-08T09:00:00+00:00",
+      "estado": "entregado",
+      "cliente": 900555888,
+      "metodoEntrega": "domicilio"
+    },
+    {
+      "id": "edfa1005-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-06-10T16:45:00+00:00",
+      "estado": "entregado",
+      "cliente": 1020304050,
+      "metodoEntrega": "recoger"
+    },
+    {
+      "id": "edfa1006-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-06-12T08:30:00+00:00",
+      "estado": "entregado",
+      "cliente": 800111222,
+      "metodoEntrega": "domicilio"
+    },
+    {
+      "id": "edfa1007-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-06-15T12:00:00+00:00",
+      "estado": "entregado",
+      "cliente": 1077555444,
+      "metodoEntrega": "domicilio"
+    },
+    {
+      "id": "edfa1008-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-06-18T17:00:00+00:00",
+      "estado": "entregado",
+      "cliente": 901234567,
+      "metodoEntrega": "domicilio"
+    },
+    {
+      "id": "edfa1009-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-06-20T15:20:00+00:00",
+      "estado": "entregado",
+      "cliente": 52345678,
+      "metodoEntrega": "recoger"
+    },
+    {
+      "id": "edfa1010-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-06-25T10:00:00+00:00",
+      "estado": "entregado",
+      "cliente": 1033888999,
+      "metodoEntrega": "domicilio"
+    },
+    {
+      "id": "edfa1011-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-07-01T11:45:00+00:00",
+      "estado": "entregado",
+      "cliente": 900876543,
+      "metodoEntrega": "domicilio"
+    },
+    {
+      "id": "edfa1012-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-07-03T13:00:00+00:00",
+      "estado": "entregado",
+      "cliente": 860001234,
+      "metodoEntrega": "recoger"
+    },
+    {
+      "id": "edfa1013-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-07-06T09:00:00+00:00",
+      "estado": "entregado",
+      "cliente": 1018456789,
+      "metodoEntrega": "recoger"
+    },
+    {
+      "id": "edfa1014-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-07-09T16:10:00+00:00",
+      "estado": "entregado",
+      "cliente": 900333222,
+      "metodoEntrega": "domicilio"
+    },
+    {
+      "id": "edfa1015-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-07-11T18:00:00+00:00",
+      "estado": "entregado",
+      "cliente": 41777888,
+      "metodoEntrega": "domicilio"
+    },
+    {
+      "id": "edfa1016-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-07-14T14:30:00+00:00",
+      "estado": "entregado",
+      "cliente": 800250350,
+      "metodoEntrega": "domicilio"
+    },
+    {
+      "id": "edfa1017-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-07-17T08:45:00+00:00",
+      "estado": "entregado",
+      "cliente": 1122334455,
+      "metodoEntrega": "recoger"
+    },
+    {
+      "id": "edfa1018-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-07-20T10:25:00+00:00",
+      "estado": "entregado",
+      "cliente": 900765432,
+      "metodoEntrega": "recoger"
+    },
+    {
+      "id": "edfa1019-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-07-23T11:00:00+00:00",
+      "estado": "entregado",
+      "cliente": 1098765432,
+      "metodoEntrega": "recoger"
+    },
+    {
+      "id": "edfa1020-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-07-26T09:50:00+00:00",
+      "estado": "entregado",
+      "cliente": 830500600,
+      "metodoEntrega": "domicilio"
+    },
+    {
+      "id": "edfa1021-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-07-28T15:00:00+00:00",
+      "estado": "entregado",
+      "cliente": 1022987654,
+      "metodoEntrega": "domicilio"
+    },
+    {
+      "id": "edfa1022-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-07-30T13:30:00+00:00",
+      "estado": "entregado",
+      "cliente": 901001002,
+      "metodoEntrega": "domicilio"
+    },
+    {
+      "id": "edfa1023-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-08-01T09:10:00+00:00",
+      "estado": "entregado",
+      "cliente": 79123456,
+      "metodoEntrega": "recoger"
+    },
+    {
+      "id": "edfa1024-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-08-03T12:00:00+00:00",
+      "estado": "entregado",
+      "cliente": 800987654,
+      "metodoEntrega": "domicilio"
+    },
+    {
+      "id": "edfa1025-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-08-05T16:20:00+00:00",
+      "estado": "entregado",
+      "cliente": 1030500400,
+      "metodoEntrega": "recoger"
+    },
+    {
+      "id": "edfa1026-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-08-07T10:40:00+00:00",
+      "estado": "entregado",
+      "cliente": 900456789,
+      "metodoEntrega": "recoger"
+    },
+    {
+      "id": "edfa1027-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-08-10T14:00:00+00:00",
+      "estado": "entregado",
+      "cliente": 1010203040,
+      "metodoEntrega": "recoger"
+    },
+    {
+      "id": "edfa1028-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-08-12T11:50:00+00:00",
+      "estado": "entregado",
+      "cliente": 860123456,
+      "metodoEntrega": "domicilio"
+    },
+    {
+      "id": "edfa1029-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-08-15T08:20:00+00:00",
+      "estado": "entregado",
+      "cliente": 52987654,
+      "metodoEntrega": "domicilio"
+    },
+    {
+      "id": "edfa1030-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-08-18T13:10:00+00:00",
+      "estado": "entregado",
+      "cliente": 900654321,
+      "metodoEntrega": "domicilio"
+    },
+    {
+      "id": "edfa1031-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-08-20T15:00:00+00:00",
+      "estado": "entregado",
+      "cliente": 900123456,
+      "metodoEntrega": "domicilio"
+    },
+    {
+      "id": "edfa1032-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-08-22T10:30:00+00:00",
+      "estado": "entregado",
+      "cliente": 79888777,
+      "metodoEntrega": "recoger"
+    },
+    {
+      "id": "edfa1033-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-08-25T09:00:00+00:00",
+      "estado": "bodega",
+      "cliente": 1505466543,
+      "metodoEntrega": "domicilio"
+    },
+    {
+      "id": "edfa1034-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-08-26T14:00:00+00:00",
+      "estado": "bodega",
+      "cliente": 3206549878,
+      "metodoEntrega": "domicilio"
+    },
+    {
+      "id": "edfa1035-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-08-28T11:30:00+00:00",
+      "estado": "entregado",
+      "cliente": 1230241654,
+      "metodoEntrega": "recoger"
+    },
+    {
+      "id": "edfa1036-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-08-29T16:00:00+00:00",
+      "estado": "entregado",
+      "cliente": 212450554,
+      "metodoEntrega": "recoger"
+    },
+    {
+      "id": "edfa1037-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-08-30T08:00:00+00:00",
+      "estado": "transportando",
+      "cliente": 900555888,
+      "metodoEntrega": "domicilio"
+    },
+    {
+      "id": "edfa1038-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-08-31T12:45:00+00:00",
+      "estado": "entregado",
+      "cliente": 1020304050,
+      "metodoEntrega": "recoger"
+    },
+    {
+      "id": "edfa1039-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-09-01T10:10:10+00:00",
+      "estado": "bodega",
+      "cliente": 800111222,
+      "metodoEntrega": "domicilio"
+    },
+    {
+      "id": "edfa1061-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-09-08T10:00:00+00:00",
+      "estado": "pagado",
+      "cliente": 860123456,
+      "metodoEntrega": "domicilio"
+    },
+    {
+      "id": "edfa1062-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-09-08T11:00:00+00:00",
+      "estado": "pendiente",
+      "cliente": 52987654,
+      "metodoEntrega": "domicilio"
+    },
+    {
+      "id": "edfa1063-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-09-08T12:00:00+00:00",
+      "estado": "pagado",
+      "cliente": 900654321,
+      "metodoEntrega": "domicilio"
+    },
+    {
+      "id": "edfa1064-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-09-08T13:00:00+00:00",
+      "estado": "pagado",
+      "cliente": 1230241654,
+      "metodoEntrega": "domicilio"
+    },
+    {
+      "id": "edfa1065-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-09-08T14:00:00+00:00",
+      "estado": "pendiente",
+      "cliente": 5648979089,
+      "metodoEntrega": "domicilio"
+    },
+    {
+      "id": "edfa1066-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-09-09T08:10:00+00:00",
+      "estado": "pendiente",
+      "cliente": 2103216508,
+      "metodoEntrega": "recoger"
+    },
+    {
+      "id": "edfa1067-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-09-09T09:20:00+00:00",
+      "estado": "pagado",
+      "cliente": 5432165749,
+      "metodoEntrega": "recoger"
+    },
+    {
+      "id": "edfa1068-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-09-09T10:30:00+00:00",
+      "estado": "pendiente",
+      "cliente": 2132468098,
+      "metodoEntrega": "domicilio"
+    },
+    {
+      "id": "edfa1069-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-09-09T11:40:00+00:00",
+      "estado": "pagado",
+      "cliente": 8887550021,
+      "metodoEntrega": "domicilio"
+    },
+    {
+      "id": "edfa1070-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-09-09T12:50:00+00:00",
+      "estado": "pendiente",
+      "cliente": 4897065409,
+      "metodoEntrega": "recoger"
+    },
+    {
+      "id": "edfa1071-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-09-10T08:00:00+00:00",
+      "estado": "pagado",
+      "cliente": 2310203215,
+      "metodoEntrega": "recoger"
+    },
+    {
+      "id": "edfa1072-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-09-10T09:05:00+00:00",
+      "estado": "pendiente",
+      "cliente": 3540540988,
+      "metodoEntrega": "recoger"
+    },
+    {
+      "id": "edfa1073-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-09-10T10:15:00+00:00",
+      "estado": "pagado",
+      "cliente": 5409684003,
+      "metodoEntrega": "domicilio"
+    },
+    {
+      "id": "edfa1074-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-09-10T11:25:00+00:00",
+      "estado": "pendiente",
+      "cliente": 1220432703,
+      "metodoEntrega": "domicilio"
+    },
+    {
+      "id": "edfa1075-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-09-10T12:35:00+00:00",
+      "estado": "pagado",
+      "cliente": 7103820179,
+      "metodoEntrega": "recoger"
+    },
+    {
+      "id": "edfa1076-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-09-11T08:30:00+00:00",
+      "estado": "pendiente",
+      "cliente": 900123456,
+      "metodoEntrega": "domicilio"
+    },
+    {
+      "id": "edfa1077-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-09-11T09:45:00+00:00",
+      "estado": "pagado",
+      "cliente": 79888777,
+      "metodoEntrega": "recoger"
+    },
+    {
+      "id": "edfa1078-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-09-11T10:55:00+00:00",
+      "estado": "pendiente",
+      "cliente": 830005678,
+      "metodoEntrega": "recoger"
+    },
+    {
+      "id": "edfa1079-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-09-11T12:05:00+00:00",
+      "estado": "pagado",
+      "cliente": 900555888,
+      "metodoEntrega": "domicilio"
+    },
+    {
+      "id": "edfa1080-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-09-11T13:15:00+00:00",
+      "estado": "pendiente",
+      "cliente": 1020304050,
+      "metodoEntrega": "recoger"
+    },
+    {
+      "id": "edfa1001-c3f2-45e3-939e-4a6d0c7f1a01",
+      "fecha": "2025-06-02T10:00:00+00:00",
+      "estado": "entregado",
+      "cliente": 900123456,
+      "metodoEntrega": "domicilio"
+    }
+  ],
+  "clientes": [
+    {
+      "id": 1505466543,
+      "nombre": "Constructora Central SAS",
+      "telefono": 3101234567,
+      "direccion": "Carrera 7 # 72-41"
+    },
+    {
+      "id": 5648979089,
+      "nombre": "Juan Pérez (Contratista)",
+      "telefono": 3119876543,
+      "direccion": "Calle 100 # 15-30"
+    },
+    {
+      "id": 2103216508,
+      "nombre": "Ferrelectricos del Norte",
+      "telefono": 3201112233,
+      "direccion": "Avenida Chile # 80-15"
+    },
+    {
+      "id": 5432165749,
+      "nombre": "Ana García (Hogar)",
+      "telefono": 3153334455,
+      "direccion": "Transversal 5 # 45-90"
+    },
+    {
+      "id": 3206549878,
+      "nombre": "Obras y Proyectos Civiles LTDA",
+      "telefono": 3187654321,
+      "direccion": "Diagonal 92 # 18-55"
+    },
+    {
+      "id": 2132468098,
+      "nombre": "Mario Rojas (Remodelaciones)",
+      "telefono": 3145556677,
+      "direccion": "Calle Falsa 123"
+    },
+    {
+      "id": 8887550021,
+      "nombre": "Inversiones y Acabados S.A.",
+      "telefono": 3178889900,
+      "direccion": "Calle 26 # 68-20"
+    },
+    {
+      "id": 4897065409,
+      "nombre": "Lucía Méndez (Arquitecta)",
+      "telefono": 3120001122,
+      "direccion": "Carrera 11 # 93-01"
+    },
+    {
+      "id": 2310203215,
+      "nombre": "Ferretería El Vecino",
+      "telefono": 3193216547,
+      "direccion": "Calle 140 # 12-80"
+    },
+    {
+      "id": 1230241654,
+      "nombre": "Carlos Valderrama (Plomero)",
+      "telefono": 3167778899,
+      "direccion": "Avenida Suba # 110-40"
+    },
+    {
+      "id": 3540540988,
+      "nombre": "Diseño Interior Moderno",
+      "telefono": 3109998877,
+      "direccion": "Carrera 15 # 85-20"
+    },
+    {
+      "id": 5409684003,
+      "nombre": "Pedro Gómez (Independiente)",
+      "telefono": 3215554433,
+      "direccion": "Avenida Boyacá # 50-10"
+    },
+    {
+      "id": 1220432703,
+      "nombre": "Suministros Industriales G&P",
+      "telefono": 3132221100,
+      "direccion": "Parque Industrial Celta Lote 5"
+    },
+    {
+      "id": 7103820179,
+      "nombre": "Manitas a la Obra (Reparaciones)",
+      "telefono": 3156667788,
+      "direccion": "Calle 70 # 20-05"
+    },
+    {
+      "id": 212450554,
+      "nombre": "Hogar Dulce Hogar Decoraciones",
+      "telefono": 3181112233,
+      "direccion": "Centro Comercial Santafé Local 302"
+    },
+    {
+      "id": 900123456,
+      "nombre": "Constructora Concreto S.A.S.",
+      "telefono": 3105550101,
+      "direccion": "Calle 80 # 70-20"
+    },
+    {
+      "id": 830005678,
+      "nombre": "Ferretería El Martillo Dorado",
+      "telefono": 3118765432,
+      "direccion": "Avenida 68 # 30-15 Sur"
+    },
+    {
+      "id": 79888777,
+      "nombre": "Ricardo Gutierrez (Maestro de Obra)",
+      "telefono": 3214443322,
+      "direccion": "Calle 170 # 8-90"
+    },
+    {
+      "id": 900555888,
+      "nombre": "Proyectos Verticales LTDA",
+      "telefono": 3182229988,
+      "direccion": "Carrera 15 # 93-50 Oficina 801"
+    },
+    {
+      "id": 1020304050,
+      "nombre": "Laura Sofia Rojas (Diseñadora)",
+      "telefono": 3156667788,
+      "direccion": "Transversal 3A # 65-10"
+    },
+    {
+      "id": 800111222,
+      "nombre": "Mantenimientos y Soluciones Integrales",
+      "telefono": 3173334455,
+      "direccion": "Diagonal 45 # 15-20"
+    },
+    {
+      "id": 901234567,
+      "nombre": "Comercializadora Ferretera Nacional",
+      "telefono": 3107776655,
+      "direccion": "Zona Franca"
+    },
+    {
+      "id": 52345678,
+      "nombre": "Marta Cifuentes (Hogar)",
+      "telefono": 3141112233,
+      "direccion": "Carrera 50 # 80-05"
+    },
+    {
+      "id": 1033888999,
+      "nombre": "Sebastián Pardo (Contratista)",
+      "telefono": 3169998877,
+      "direccion": "Calle 9 # 20-40"
+    },
+    {
+      "id": 900876543,
+      "nombre": "Acabados y Estucos Premium S.A.",
+      "telefono": 3112345678,
+      "direccion": "Avenida Las Américas # 50-10"
+    },
+    {
+      "id": 860001234,
+      "nombre": "Tornillos y Partes Industriales",
+      "telefono": 3208765432,
+      "direccion": "Barrio Ricaurte"
+    },
+    {
+      "id": 1018456789,
+      "nombre": "David Vélez (Arquitecto)",
+      "telefono": 3187654321,
+      "direccion": "Carrera 9 # 78-40"
+    },
+    {
+      "id": 900333222,
+      "nombre": "Inversiones y Obras del Futuro",
+      "telefono": 3104321876,
+      "direccion": "Autopista Norte Km 18"
+    },
+    {
+      "id": 41777888,
+      "nombre": "Patricia Valencia (Remodelación)",
+      "telefono": 3158765432,
+      "direccion": "Calle 53 # 7-41"
+    },
+    {
+      "id": 800250350,
+      "nombre": "Servicios Generales de Plomería SAS",
+      "telefono": 3176543210,
+      "direccion": "Avenida Ciudad de Cali # 60-10"
+    },
+    {
+      "id": 1122334455,
+      "nombre": "Julián Arango (Electricista)",
+      "telefono": 3195432109,
+      "direccion": "Transversal 90 # 40-50"
+    },
+    {
+      "id": 900765432,
+      "nombre": "Materiales para Construcción La Roca",
+      "telefono": 3110987654,
+      "direccion": "Carretera Central del Norte"
+    },
+    {
+      "id": 1098765432,
+      "nombre": "Miguel Ángel Santos (Ebanista)",
+      "telefono": 3151098765,
+      "direccion": "Barrio 12 de Octubre"
+    },
+    {
+      "id": 830500600,
+      "nombre": "Drywall y Cielos Rasos Bogotá",
+      "telefono": 3186543210,
+      "direccion": "Calle 6 # 30-10"
+    },
+    {
+      "id": 1022987654,
+      "nombre": "Valentina Torres (Paisajista)",
+      "telefono": 3105432109,
+      "direccion": "Vivero El Bosque"
+    },
+    {
+      "id": 901001002,
+      "nombre": "Dotaciones y Suministros Empresariales",
+      "telefono": 3132109876,
+      "direccion": "Carrera 68D # 25B-80"
+    },
+    {
+      "id": 79123456,
+      "nombre": "Héctor ",
+      "telefono": 3167654321,
+      "direccion": "Barrio Las Ferias"
+    },
+    {
+      "id": 800987654,
+      "nombre": "Impermeabilizaciones Técnicas S.A.S",
+      "telefono": 3216543210,
+      "direccion": "Calle 10 # 4-20 Este"
+    },
+    {
+      "id": 1030500400,
+      "nombre": "Daniela Montero (Independiente)",
+      "telefono": 3198765432,
+      "direccion": "Calle 150 # 18-30"
+    },
+    {
+      "id": 900456789,
+      "nombre": "Aluminios y Vidrios del Centro",
+      "telefono": 3101234567,
+      "direccion": "Calle 13 # 18-50"
+    },
+    {
+      "id": 1010203040,
+      "nombre": "Óscar Iván Zuluaga (Carpintero)",
+      "telefono": 3153210987,
+      "direccion": "Barrio Restrepo"
+    },
+    {
+      "id": 860123456,
+      "nombre": "Agregados y Materiales Pétreos",
+      "telefono": 3182109876,
+      "direccion": "Cantera Vía Siberia-Cota"
+    },
+    {
+      "id": 52987654,
+      "nombre": "Gloria Estefan (Decoradora)",
+      "telefono": 3118765432,
+      "direccion": "Calle 95 # 11A-20"
+    },
+    {
+      "id": 900654321,
+      "nombre": "Soluciones Eléctricas de Alta Tensión",
+      "telefono": 3171098765,
+      "direccion": "Avenida El Dorado # 90-10"
+    },
+    {
+      "id": 1077555444,
+      "nombre": "David Correa (Ingeniero Civil)",
+      "telefono": 3198887766,
+      "direccion": "Calle 127 # 70-30 Apto 502"
+    }
+  ],
+  "productos": [
+    {
+      "sku": "TOR-001",
+      "stock": 5000,
+      "estado": "disponible",
+      "nombre": "Tornillo Autoperforante 3/8\" x 1\"",
+      "precio": 250,
+      "categoria": "Tornillos"
+    },
+    {
+      "sku": "TOR-003",
+      "stock": 12000,
+      "estado": "disponible",
+      "nombre": "Tornillo Drywall 1\" x 6",
+      "precio": 120,
+      "categoria": "Tornillos"
+    },
+    {
+      "sku": "TOR-005",
+      "stock": 10000,
+      "estado": "disponible",
+      "nombre": "Tuerca Hexagonal 5/16\"",
+      "precio": 100,
+      "categoria": "Tuercas"
+    },
+    {
+      "sku": "TOR-006",
+      "stock": 15000,
+      "estado": "disponible",
+      "nombre": "Arandela Plana 5/16\"",
+      "precio": 50,
+      "categoria": "Arandelas"
+    },
+    {
+      "sku": "TOR-008",
+      "stock": 6000,
+      "estado": "disponible",
+      "nombre": "Chazo Plástico 1/4\"",
+      "precio": 80,
+      "categoria": "Chazos"
+    },
+    {
+      "sku": "TOR-010",
+      "stock": 20000,
+      "estado": "disponible",
+      "nombre": "Puntilla con Cabeza 1\"",
+      "precio": 10,
+      "categoria": "Puntillas"
+    },
+    {
+      "sku": "TOR-013",
+      "stock": 8500,
+      "estado": "disponible",
+      "nombre": "Arandela de Presión 1/4\"",
+      "precio": 70,
+      "categoria": "Arandelas"
+    },
+    {
+      "sku": "TOR-016",
+      "stock": 9000,
+      "estado": "disponible",
+      "nombre": "Remache Pop 3/16\" x 1/2\"",
+      "precio": 150,
+      "categoria": "Remaches"
+    },
+    {
+      "sku": "TOR-017",
+      "stock": 6500,
+      "estado": "disponible",
+      "nombre": "Tornillo para Aglomerado #8 x 1 1/4\"",
+      "precio": 190,
+      "categoria": "Tornillos"
+    },
+    {
+      "sku": "TOR-019",
+      "stock": 11000,
+      "estado": "disponible",
+      "nombre": "Arandela Grower 3/8\"",
+      "precio": 60,
+      "categoria": "Arandelas"
+    },
+    {
+      "sku": "TOR-020",
+      "stock": 13000,
+      "estado": "disponible",
+      "nombre": "Tornillo Cabeza de Gota 1/8\" x 1/2\"",
+      "precio": 110,
+      "categoria": "Tornillos"
+    },
+    {
+      "sku": "TOR-002",
+      "stock": 8000,
+      "estado": "agotado",
+      "nombre": "Tornillo para Madera 1/2\" x 2\"",
+      "precio": 180,
+      "categoria": "Tornillos"
+    },
+    {
+      "sku": "TOR-009",
+      "stock": 7500,
+      "estado": "agotado",
+      "nombre": "Tornillo Roscalata 1/4\" x 1\"",
+      "precio": 200,
+      "categoria": "Tornillos"
+    },
+    {
+      "sku": "TOR-014",
+      "stock": 1500,
+      "estado": "agotado",
+      "nombre": "Perno de Anclaje 3/8\" x 3\"",
+      "precio": 1200,
+      "categoria": "Pernos"
+    },
+    {
+      "sku": "TOR-018",
+      "stock": 4000,
+      "estado": "agotado",
+      "nombre": "Tuerca Hexagonal con Inserto de Nylon 1/4\"",
+      "precio": 180,
+      "categoria": "Tuercas"
+    },
+    {
+      "sku": "TOR-004",
+      "stock": 3500,
+      "estado": "descontinuado",
+      "nombre": "Tornillo Hexagonal 5/16\" x 3\"",
+      "precio": 400,
+      "categoria": "Tornillos"
+    },
+    {
+      "sku": "TOR-007",
+      "stock": 2000,
+      "estado": "descontinuado",
+      "nombre": "Tornillo para Techo 2 1/2\" x 10",
+      "precio": 800,
+      "categoria": "Tornillos"
+    },
+    {
+      "sku": "TOR-012",
+      "stock": 3800,
+      "estado": "descontinuado",
+      "nombre": "Tuerca Mariposa 1/4\"",
+      "precio": 220,
+      "categoria": "Tuercas"
+    },
+    {
+      "sku": "TOR-015",
+      "stock": 2800,
+      "estado": "descontinuado",
+      "nombre": "Tornillo Allen 1/4\" x 1\"",
+      "precio": 450,
+      "categoria": "Tornillos"
+    },
+    {
+      "sku": "TOR-011",
+      "stock": 4200,
+      "estado": "disponible",
+      "nombre": "Tornillo Estufa 3/16\" x 1 1/2\"",
+      "precio": 300,
+      "categoria": "Tornillos"
+    }
+  ],
+  "detalle_pedidos": [
+    {
+      "id": "f51e0001-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1001-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 10000,
+      "producto": "TOR-001"
+    },
+    {
+      "id": "f51e0002-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1001-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 10000,
+      "producto": "TOR-003"
+    },
+    {
+      "id": "f51e0003-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1001-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 20000,
+      "producto": "TOR-010"
+    },
+    {
+      "id": "f51e0004-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1002-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 50,
+      "producto": "TOR-002"
+    },
+    {
+      "id": "f51e0005-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1002-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 100,
+      "producto": "TOR-008"
+    },
+    {
+      "id": "f51e0006-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1002-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 50,
+      "producto": "TOR-009"
+    },
+    {
+      "id": "f51e0007-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1003-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 5000,
+      "producto": "TOR-005"
+    },
+    {
+      "id": "f51e0008-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1003-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 10000,
+      "producto": "TOR-006"
+    },
+    {
+      "id": "f51e0009-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1003-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 5000,
+      "producto": "TOR-013"
+    },
+    {
+      "id": "f51e0010-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1003-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 5000,
+      "producto": "TOR-019"
+    },
+    {
+      "id": "f51e0011-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1004-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 8000,
+      "producto": "TOR-016"
+    },
+    {
+      "id": "f51e0012-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1004-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 10000,
+      "producto": "TOR-020"
+    },
+    {
+      "id": "f51e0013-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1005-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 20,
+      "producto": "TOR-012"
+    },
+    {
+      "id": "f51e0014-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1005-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 30,
+      "producto": "TOR-011"
+    },
+    {
+      "id": "f51e0015-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1006-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 100,
+      "producto": "TOR-014"
+    },
+    {
+      "id": "f51e0016-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1006-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 200,
+      "producto": "TOR-015"
+    },
+    {
+      "id": "f51e0017-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1007-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 50,
+      "producto": "TOR-004"
+    },
+    {
+      "id": "f51e0018-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1008-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 1500,
+      "producto": "TOR-007"
+    },
+    {
+      "id": "f51e0019-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1009-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 250,
+      "producto": "TOR-017"
+    },
+    {
+      "id": "f51e0020-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1009-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 100,
+      "producto": "TOR-018"
+    },
+    {
+      "id": "f51e0021-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1010-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 150,
+      "producto": "TOR-001"
+    },
+    {
+      "id": "f51e0022-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1011-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 500,
+      "producto": "TOR-020"
+    },
+    {
+      "id": "f51e0023-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1012-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 3000,
+      "producto": "TOR-016"
+    },
+    {
+      "id": "f51e0024-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1013-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 25,
+      "producto": "TOR-011"
+    },
+    {
+      "id": "f51e0025-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1013-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 25,
+      "producto": "TOR-015"
+    },
+    {
+      "id": "f51e0026-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1014-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 5000,
+      "producto": "TOR-003"
+    },
+    {
+      "id": "f51e0027-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1014-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 5000,
+      "producto": "TOR-017"
+    },
+    {
+      "id": "f51e0028-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1015-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 20,
+      "producto": "TOR-008"
+    },
+    {
+      "id": "f51e0029-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1016-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 400,
+      "producto": "TOR-009"
+    },
+    {
+      "id": "f51e0030-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1017-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 500,
+      "producto": "TOR-010"
+    },
+    {
+      "id": "f51e0031-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1018-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 1000,
+      "producto": "TOR-005"
+    },
+    {
+      "id": "f51e0032-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1018-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 2000,
+      "producto": "TOR-006"
+    },
+    {
+      "id": "f51e0033-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1019-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 20,
+      "producto": "TOR-002"
+    },
+    {
+      "id": "f51e0034-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1020-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 1000,
+      "producto": "TOR-003"
+    },
+    {
+      "id": "f51e0035-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1021-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 5,
+      "producto": "TOR-012"
+    },
+    {
+      "id": "f51e0036-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1022-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 300,
+      "producto": "TOR-001"
+    },
+    {
+      "id": "f51e0037-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1023-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 10,
+      "producto": "TOR-004"
+    },
+    {
+      "id": "f51e0038-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1024-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 500,
+      "producto": "TOR-013"
+    },
+    {
+      "id": "f51e0039-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1024-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 500,
+      "producto": "TOR-019"
+    },
+    {
+      "id": "f51e0040-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1025-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 60,
+      "producto": "TOR-017"
+    },
+    {
+      "id": "f51e0041-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1026-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 25,
+      "producto": "TOR-007"
+    },
+    {
+      "id": "f51e0042-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1027-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 150,
+      "producto": "TOR-008"
+    },
+    {
+      "id": "f51e0043-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1027-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 150,
+      "producto": "TOR-009"
+    },
+    {
+      "id": "f51e0044-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1028-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 1000,
+      "producto": "TOR-014"
+    },
+    {
+      "id": "f51e0045-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1029-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 100,
+      "producto": "TOR-010"
+    },
+    {
+      "id": "f51e0046-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1030-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 400,
+      "producto": "TOR-018"
+    },
+    {
+      "id": "f51e0047-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1031-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 3500,
+      "producto": "TOR-001"
+    },
+    {
+      "id": "f51e0048-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1032-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 120,
+      "producto": "TOR-002"
+    },
+    {
+      "id": "f51e0049-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1033-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 5000,
+      "producto": "TOR-010"
+    },
+    {
+      "id": "f51e0050-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1034-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 200,
+      "producto": "TOR-014"
+    },
+    {
+      "id": "f51e0051-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1034-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 200,
+      "producto": "TOR-007"
+    },
+    {
+      "id": "f51e0052-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1035-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 200,
+      "producto": "TOR-009"
+    },
+    {
+      "id": "f51e0053-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1036-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 50,
+      "producto": "TOR-011"
+    },
+    {
+      "id": "f51e0054-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1037-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 4500,
+      "producto": "TOR-016"
+    },
+    {
+      "id": "f51e0055-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1038-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 15,
+      "producto": "TOR-012"
+    },
+    {
+      "id": "f51e0056-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1038-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 100,
+      "producto": "TOR-020"
+    },
+    {
+      "id": "f51e0057-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1039-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 100,
+      "producto": "TOR-001"
+    },
+    {
+      "id": "f51e0058-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1040-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 200,
+      "producto": "TOR-002"
+    },
+    {
+      "id": "f51e0059-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1041-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 300,
+      "producto": "TOR-003"
+    },
+    {
+      "id": "f51e0060-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1042-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 40,
+      "producto": "TOR-004"
+    },
+    {
+      "id": "f51e0061-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1043-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 500,
+      "producto": "TOR-005"
+    },
+    {
+      "id": "f51e0062-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1044-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 600,
+      "producto": "TOR-006"
+    },
+    {
+      "id": "f51e0064-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1046-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 80,
+      "producto": "TOR-008"
+    },
+    {
+      "id": "f51e0065-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1047-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 90,
+      "producto": "TOR-009"
+    },
+    {
+      "id": "f51e0066-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1048-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 1000,
+      "producto": "TOR-010"
+    },
+    {
+      "id": "f51e0067-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1049-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 110,
+      "producto": "TOR-011"
+    },
+    {
+      "id": "f51e0068-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1050-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 12,
+      "producto": "TOR-012"
+    },
+    {
+      "id": "f51e0069-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1051-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 130,
+      "producto": "TOR-013"
+    },
+    {
+      "id": "f51e0070-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1052-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 14,
+      "producto": "TOR-014"
+    },
+    {
+      "id": "f51e0071-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1053-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 15,
+      "producto": "TOR-015"
+    },
+    {
+      "id": "f51e0072-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1054-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 160,
+      "producto": "TOR-016"
+    },
+    {
+      "id": "f51e0073-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1055-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 170,
+      "producto": "TOR-017"
+    },
+    {
+      "id": "f51e0074-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1056-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 180,
+      "producto": "TOR-018"
+    },
+    {
+      "id": "f51e0075-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1057-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 190,
+      "producto": "TOR-019"
+    },
+    {
+      "id": "f51e0076-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1058-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 200,
+      "producto": "TOR-020"
+    },
+    {
+      "id": "f51e0077-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1059-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 250,
+      "producto": "TOR-001"
+    },
+    {
+      "id": "f51e0078-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1059-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 250,
+      "producto": "TOR-005"
+    },
+    {
+      "id": "f51e0079-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1060-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 30,
+      "producto": "TOR-002"
+    },
+    {
+      "id": "f51e0080-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1061-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 450,
+      "producto": "TOR-003"
+    },
+    {
+      "id": "f51e0081-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1062-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 55,
+      "producto": "TOR-004"
+    },
+    {
+      "id": "f51e0082-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1063-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 650,
+      "producto": "TOR-005"
+    },
+    {
+      "id": "f51e0083-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1063-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 650,
+      "producto": "TOR-018"
+    },
+    {
+      "id": "f51e0084-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1064-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 750,
+      "producto": "TOR-006"
+    },
+    {
+      "id": "f51e0085-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1064-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 750,
+      "producto": "TOR-013"
+    },
+    {
+      "id": "f51e0086-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1064-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 750,
+      "producto": "TOR-019"
+    },
+    {
+      "id": "f51e0087-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1065-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 85,
+      "producto": "TOR-007"
+    },
+    {
+      "id": "f51e0088-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1066-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 95,
+      "producto": "TOR-008"
+    },
+    {
+      "id": "f51e0089-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1067-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 105,
+      "producto": "TOR-009"
+    },
+    {
+      "id": "f51e0090-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1068-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 5000,
+      "producto": "TOR-010"
+    },
+    {
+      "id": "f51e0091-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1069-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 115,
+      "producto": "TOR-011"
+    },
+    {
+      "id": "f51e0092-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1070-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 22,
+      "producto": "TOR-012"
+    },
+    {
+      "id": "f51e0093-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1071-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 330,
+      "producto": "TOR-013"
+    },
+    {
+      "id": "f51e0094-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1072-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 44,
+      "producto": "TOR-014"
+    },
+    {
+      "id": "f51e0095-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1073-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 55,
+      "producto": "TOR-015"
+    },
+    {
+      "id": "f51e0096-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1074-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 660,
+      "producto": "TOR-016"
+    },
+    {
+      "id": "f51e0097-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1075-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 770,
+      "producto": "TOR-017"
+    },
+    {
+      "id": "f51e0098-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1076-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 880,
+      "producto": "TOR-018"
+    },
+    {
+      "id": "f51e0099-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1077-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 990,
+      "producto": "TOR-019"
+    },
+    {
+      "id": "f51e0100-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1078-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 1100,
+      "producto": "TOR-020"
+    },
+    {
+      "id": "f51e0101-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1079-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 1250,
+      "producto": "TOR-001"
+    },
+    {
+      "id": "f51e0102-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1079-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 2500,
+      "producto": "TOR-003"
+    },
+    {
+      "id": "f51e0103-c8b8-4c6e-8129-e85d475c742c",
+      "pedido": "edfa1080-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 10,
+      "producto": "TOR-002"
+    },
+    {
+      "id": "43664dd4-f414-447c-9c6b-5554333c4cea",
+      "pedido": "edfa1001-c3f2-45e3-939e-4a6d0c7f1a01",
+      "cantidad": 4,
+      "producto": "TOR-009"
+    }
+  ]
+}
