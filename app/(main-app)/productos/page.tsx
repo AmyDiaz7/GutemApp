@@ -4,7 +4,7 @@ import { Package } from "lucide-react";
 
 import { ProductCatalog } from "@/components/productos/product-catalog";
 import { ProductDialog } from "@/components/productos/product-dialog";
-import { ProductPageActions } from "@/components/productos/product-page-actions";
+import { CatalogPageActions } from "@/components/catalog-page-actions";
 import { ProductSummary } from "@/components/productos/product-summary";
 
 // Centraliza el estado del inventario y los cálculos que usan los componentes.
@@ -54,7 +54,7 @@ export default function ProductosPage() {
       <ProductCatalog {...catalogProps} />
 
       {/* Mantiene los botones fijos; la referencia indica al botón de regreso dónde desplazarse. */}
-      <ProductPageActions
+      <CatalogPageActions
         showScrollTop={showScrollTop}
         catalogTitleRef={catalogProps.catalogTitleRef}
         onCreate={openCreate}

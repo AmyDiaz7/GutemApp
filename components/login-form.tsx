@@ -36,7 +36,7 @@ export default function LoginForm({
     // Comprueba los campos obligatorios y el formato del correo antes de continuar.
     if (!event.currentTarget.checkValidity()) return;
 
-    // Abre el panel sin recargar toda la aplicación.
+    // Continúa al panel tras la validación del navegador; aquí no se comprueba la identidad.
     router.push("/dashboard");
   }
 

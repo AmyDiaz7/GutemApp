@@ -1,7 +1,6 @@
 import { ArrowDown, Boxes, Check } from "lucide-react";
-import type { ReactNode } from "react";
 
-import { Card, CardContent } from "@/components/ui/card";
+import { SummaryCard } from "@/components/summary-card";
 // Importa la función que formatea los números a un formato legible con separadores de miles y decimales.
 import { numberFormatter } from "@/lib/formatters";
 // Importa la constante que define el stock bajo para mostrarlo en la tarjeta correspondiente.
@@ -49,35 +48,5 @@ export function ProductSummary({
         color="bg-orange-100 text-orange-700"
       />
     </section>
-  );
-}
-
-// Crea una tarjeta reutilizable donde icon puede ser cualquier elemento de React.
-function SummaryCard({
-  title,
-  value,
-  detail,
-  icon,
-  color,
-}: {
-  title: string;
-  value: string;
-  detail: string;
-  icon: ReactNode;
-  color: string;
-}) {
-  return (
-    <Card className="rounded-2xl py-0 shadow-sm">
-      <CardContent className="flex items-start justify-between gap-4 p-5">
-        <div>
-          <p className="text-sm text-muted-foreground">{title}</p>
-          <p className="mt-2 text-2xl font-semibold tabular-nums">{value}</p>
-          <p className="mt-1 text-xs text-muted-foreground">{detail}</p>
-        </div>
-        <span className={`rounded-xl p-2.5 ${color}`} aria-hidden="true">
-          {icon}
-        </span>
-      </CardContent>
-    </Card>
   );
 }

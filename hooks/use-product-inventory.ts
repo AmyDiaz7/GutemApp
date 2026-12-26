@@ -1,11 +1,14 @@
 // Indica que este archivo se ejecuta en el navegador para poder usar hooks de React.
 "use client";
 
-import { useEffect, useRef, useState, type FormEvent } from "react";
+import { useState, type FormEvent } from "react";
 
+import { useCatalogPagination } from "@/hooks/use-catalog-pagination";
+import { useCatalogScrollTop } from "@/hooks/use-catalog-scroll-top";
+import { useDialogTransition } from "@/hooks/use-dialog-transition";
 import type { ProductCatalogProps } from "@/components/productos/product-catalog";
 import type { ProductDialogProps } from "@/components/productos/product-dialog";
-import data from "@/lib/mock-data/data.json";
+import { useAppData } from "@/components/app-data-provider";
 // Importa los formateadores de moneda y número para mostrar los valores de manera legible.
 import { copFormatter, numberFormatter } from "@/lib/formatters";
 // Importa funciones y tipos relacionados con los productos, como crear un producto en blanco, obtener el siguiente SKU, verificar si hay stock bajo, y los nombres y colores de estado.
@@ -20,29 +23,25 @@ import {
   type SortColumn,
 } from "@/lib/product-utils";
 
-const initialProducts: Product[] = data.productos;
-
 // Centraliza el estado, los filtros, la paginación y las acciones del inventario de productos.
 export function useProductInventory() {
-  const [products, setProducts] = useState(initialProducts);
+  const { appData, setProducts } = useAppData();
+  const products = appData.products;
   const [search, setSearch] = useState("");
   const [selectedCategories, setSelectedCategories] = useState<string[]>([]);
   const [selectedStatuses, setSelectedStatuses] = useState<string[]>([]);
   const [sortColumn, setSortColumn] = useState<SortColumn>("nombre");
   const [sortDirection, setSortDirection] = useState<"asc" | "desc">("asc");
-  const [pageSize, setPageSize] = useState(8);
-  const [page, setPage] = useState(1);
-  const [showScrollTop, setShowScrollTop] = useState(false);
-  const [dialog, setDialog] = useState<DialogMode>(null);
-
-  // Controla el cierre progresivo del diálogo para dar tiempo a su animación.
-  const [isDialogClosing, setIsDialogClosing] = useState(false);
+  const { catalogTitleRef, showScrollTop } = useCatalogScrollTop();
+  const {
+    dialog,
+    isDialogClosing,
+    openDialog,
+    closeDialog: closeAnimatedDialog,
+  } = useDialogTransition<Exclude<DialogMode, null>>();
   const [selectedProduct, setSelectedProduct] = useState<Product | null>(null);
   const [form, setForm] = useState<Product>(blankProduct);
   const [formError, setFormError] = useState("");
-
-  // Guarda una referencia al título del catálogo para detectar cuándo sale de la vista al hacer scroll.
-  const catalogTitleRef = useRef<HTMLDivElement>(null);
 
   // Obtiene las categorías y estados sin duplicados usando Set y los ordena alfabéticamente.
   const categories = [
@@ -60,6 +59,8 @@ export function useProductInventory() {
       [product.sku, product.nombre, product.categoria].some((value) =>
         value.toLocaleLowerCase("es").includes(searchText),
       );
+
+    // Combina la búsqueda y ambos filtros; cada filtro acepta cualquiera de sus opciones seleccionadas.
     const matchesCategory =
       selectedCategories.length === 0 ||
       selectedCategories.includes(product.categoria);
@@ -88,48 +89,27 @@ export function useProductInventory() {
     return sortDirection === "asc" ? result : -result;
   });
 
-  // Calcula las páginas disponibles y evita quedar en una página inexistente si cambian los filtros.
-  const pageCount = Math.max(1, Math.ceil(sortedProducts.length / pageSize));
-  const currentPage = Math.min(page, pageCount);
+  const {
+    pageCount,
+    currentPage,
+    pageSize,
+    setPageSize,
+    setPage,
+    startIndex,
+    endIndex,
+    firstItem,
+    lastItem,
+  } = useCatalogPagination(sortedProducts.length);
   const visibleProducts = sortedProducts.slice(
-    (currentPage - 1) * pageSize,
-    currentPage * pageSize,
+    startIndex,
+    endIndex,
   );
   const availableCount = products.filter(
     (product) => product.estado === "disponible",
   ).length;
   const lowStockCount = products.filter(isLowStock).length;
-  const firstItem = sortedProducts.length
-    ? (currentPage - 1) * pageSize + 1
-    : 0;
-  const lastItem = Math.min(currentPage * pageSize, sortedProducts.length);
   const hasFilters =
     selectedCategories.length > 0 || selectedStatuses.length > 0;
-
-  // Espera 200 ms antes de ocultar el diálogo para que alcance a terminar su animación de cierre.
-  useEffect(() => {
-    if (!isDialogClosing) return;
-
-    const timeoutId = window.setTimeout(() => {
-      setDialog(null);
-      setIsDialogClosing(false);
-    }, 200);
-
-    return () => window.clearTimeout(timeoutId);
-  }, [isDialogClosing]);
-
-  // Escucha el desplazamiento de la página y muestra el botón de volver arriba cuando el título desaparece.
-  useEffect(() => {
-    function updateScrollButton() {
-      const title = catalogTitleRef.current;
-      setShowScrollTop(Boolean(title && title.getBoundingClientRect().top < 0));
-    }
-
-    window.addEventListener("scroll", updateScrollButton, { passive: true });
-    updateScrollButton();
-
-    return () => window.removeEventListener("scroll", updateScrollButton);
-  }, []);
 
   function clearFilters() {
     setSelectedCategories([]);
@@ -159,24 +139,19 @@ export function useProductInventory() {
     setSelectedProduct(null);
     setForm({ ...blankProduct, sku: getNextSku(products) });
     setFormError("");
-    setDialog("create");
+    openDialog("create");
   }
 
   function openEdit(product: Product) {
     setSelectedProduct(product);
     setForm({ ...product });
     setFormError("");
-    setDialog("edit");
+    openDialog("edit");
   }
 
   // Cierra el diálogo al instante si el usuario tiene activada la preferencia de reducir animaciones.
   function closeDialog() {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      setDialog(null);
-      setIsDialogClosing(false);
-    } else {
-      setIsDialogClosing(true);
-    }
+    closeAnimatedDialog();
     setFormError("");
   }
 
@@ -220,6 +195,19 @@ export function useProductInventory() {
 
   function deleteProduct() {
     if (!selectedProduct) return;
+
+    // Conserva productos que ya aparecen en pedidos para no romper el historial.
+    const hasOrderHistory = appData.orders.some((order) =>
+      order.detalles.some((item) => item.producto === selectedProduct.sku),
+    );
+
+    if (hasOrderHistory) {
+      setFormError(
+        "No se puede eliminar este producto porque aparece en el historial de pedidos.",
+      );
+      return;
+    }
+
     setProducts(
       products.filter((product) => product.sku !== selectedProduct.sku),
     );
@@ -260,7 +248,7 @@ export function useProductInventory() {
     statusNames,
     statusColors,
     setSelectedProduct,
-    setDialog,
+    openDialog,
     openEdit,
   };
 

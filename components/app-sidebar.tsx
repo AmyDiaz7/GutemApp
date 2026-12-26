@@ -10,7 +10,7 @@ import {
   SidebarHeader,
 } from "@/components/ui/sidebar";
 
-// Datos de ejemplo para la barra lateral.
+// Guarda los datos de ejemplo que muestran el usuario y las rutas disponibles.
 const data = {
   user: {
     name: "shadcn",

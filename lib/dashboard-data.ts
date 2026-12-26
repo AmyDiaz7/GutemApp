@@ -1,5 +1,5 @@
-// Datos de ejemplo para el gráfico del dashboard.
-// Cada objeto representa una fecha y el total de ventas que el gráfico puede mostrar.
+// Guarda datos de ejemplo para el gráfico del dashboard.
+// Guarda una fecha y el total de ventas correspondiente en cada objeto.
 export const chartData = [
   { date: "2024-04-01", ventas: 3720000 },
   { date: "2024-04-02", ventas: 2770000 },
